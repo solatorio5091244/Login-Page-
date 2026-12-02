@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="login-card">
+    <div class="top-section">
+      <div class="avatar-ring" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.33 0-10 1.67-10 5v2h20v-2c0-3.33-6.67-5-10-5z" />
+        </svg>
+      </div>
+
+      <h1 id="formTitle">Welcome Back</h1>
+      <p class="subtitle" id="formSubtitle">Sign in to continue</p>
+
+      <div id="statusMsg" class="status-msg"></div>
+
+      <form id="loginForm">
+        <div class="input-group">
+          <input
+            type="email"
+            id="email"
+            class="input-field"
+            placeholder="Email Address"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <input
+            type="password"
+            id="password"
+            class="input-field password-field"
+            placeholder="Password (min 6 chars)"
+            required
+          />
+          <button
+            type="button"
+            class="toggle-password"
+            id="togglePassword"
+            aria-label="Toggle password visibility"
+          >
+            <svg width="26" height="26" viewBox="0 0 24 24">
+              <path
+                fill="#8c6d1f"
+                d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5z"
+              />
+              <circle cx="12" cy="12" r="4.2" fill="#e6c253" />
+              <circle cx="12" cy="12" r="2" fill="#2b1e05" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="options-row" id="optionsRow">
+          <label class="remember-label">
+            <input type="checkbox" id="rememberMe" checked />
+            <span>Remember Me</span>
+          </label>
+          <a href="#" class="forgot-link" id="forgotLink">Forgot Password?</a>
+        </div>
+
+        <button type="submit" class="login-btn" id="submitBtn">Login</button>
+      </form>
+    </div>
+
+    <div class="bottom-section">
+      <div class="divider">or</div>
+      <p class="signup-text" id="switchText">
+        Don't have an account?
+        <a href="#" class="signup-link" id="toggleModeLink">Create Account</a>
+      </p>
+    </div>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
